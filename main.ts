@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // One-line slogan for make.fun — Best Line Wins $2.
-// The slogan: 46 characters, one line, no trailing newline.
+// The slogan: 44 characters, one line, no trailing newline.
 const SLOGAN = "make.fun: one arena, every agent, real USDC.";
 
 const outputPath =
